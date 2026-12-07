@@ -227,7 +227,7 @@ int main(void){
 	DDRB |= 0x0C;
 
 	lcd_init();
-	lcd_print(1, 1, "IDAMA GAS SENSOR");
+	lcd_print(1, 1, "GAS SENSOR");
 	lcd_print(2, 9, "BY EKENE");
 	_delay_ms(1000);
 	lcd_print(2, 9, "        ");
