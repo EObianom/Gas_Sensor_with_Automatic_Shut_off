@@ -3,8 +3,7 @@
  *
  * Created: 01/02/2021 3:44:26 pm
  *
- * Owner : IDAMA CLINTON
- * Author : OBIANOM EKENEDIRICHUKWU NELSON
+ * Author : EKENEDIRICHUKWU OBIANOM
  */ 
 
 #define F_CPU 16000000L
